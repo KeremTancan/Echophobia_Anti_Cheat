@@ -1,0 +1,32 @@
+# Echophobia Hybrid AI-Assisted Anti-Cheat System — Global Configuration
+project:
+  name: "Echophobia Hybrid Anti-Cheat"
+  author: "Kerem Tancan (222923103)"
+  random_seed: 42
+
+paths:
+  raw_telemetry_dir: "c:/Users/tanca/OneDrive/Belgeler/GitHub/Echophobia_Data_Mining/CodeName_Echo_Telemetry"
+  unity_project_dir: "c:/Users/tanca/OneDrive/Belgeler/GitHub/CodeName_Echo"
+  cache_dir: "data/cache"
+  processed_dir: "data/processed"
+  models_dir: "models"
+  reports_dir: "reports"
+  figures_dir: "reports/figures"
+
+telemetry:
+  sampling_hz: 10.0
+  nominal_dt: 0.1
+  min_session_ticks: 100        # >= 10 seconds (matches Alayed 2015 minimum window)
+  valid_dt_min: 0.02
+  valid_dt_max: 0.50            # >0.5s indicates lag spike / pause / disconnect gap
+  noise_active_threshold_sec: 4.0
+  dist_sentinel: 900.0          # values >= 900 (999) mean no valid target/entity
+
+modeling:
+  # Sliding windows aligned with Alayed (2015): 10s, 30s, 60s
+  window_sizes_sec: [10, 30, 60]
+  window_stride_ratio: 0.5      # 50% overlap for training windows
+  cv_folds: 5                   # StratifiedGroupKFold grouped by sessionId/playerGuid
+  target_max_fpr: 0.01          # Strict <1% FPR budget (target 0% at session level)
+  bootstrap_iterations: 1000
+  onnx_opset: 12                # Most stable opset for Unity Sentis

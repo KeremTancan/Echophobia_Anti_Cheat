@@ -1,0 +1,185 @@
+{
+  "best_pm_method": "PM_Ensemble_Gauss_AE",
+  "pm_benchmark": [
+    {
+      "method": "Gaussian_Global",
+      "win_roc_auc": 0.8340343586770753,
+      "sess_roc_auc": 0.9360630193905817,
+      "sess_tpr_at_1pct_fpr": 0.5723684210526315,
+      "sess_fpr_at_1pct_budget": 0.013157894736842105,
+      "sess_fp_at_1pct_budget": 2,
+      "sess_tpr_at_5pct_fpr": 0.8098684210526316,
+      "sess_fpr_at_5pct_budget": 0.05921052631578947,
+      "sess_f1_at_5pct_budget": 0.8920289855072464
+    },
+    {
+      "method": "Gaussian_PlaystyleClustered",
+      "win_roc_auc": 0.8285303886113857,
+      "sess_roc_auc": 0.9333578601108035,
+      "sess_tpr_at_1pct_fpr": 0.5138157894736842,
+      "sess_fpr_at_1pct_budget": 0.013157894736842105,
+      "sess_fp_at_1pct_budget": 2,
+      "sess_tpr_at_5pct_fpr": 0.7328947368421053,
+      "sess_fpr_at_5pct_budget": 0.07236842105263158,
+      "sess_f1_at_5pct_budget": 0.8423440453686201
+    },
+    {
+      "method": "IsolationForest",
+      "win_roc_auc": 0.7484551980302105,
+      "sess_roc_auc": 0.8014542936288088,
+      "sess_tpr_at_1pct_fpr": 0.3026315789473684,
+      "sess_fpr_at_1pct_budget": 0.02631578947368421,
+      "sess_fp_at_1pct_budget": 4,
+      "sess_tpr_at_5pct_fpr": 0.42039473684210527,
+      "sess_fpr_at_5pct_budget": 0.05263157894736842,
+      "sess_f1_at_5pct_budget": 0.5897554222427319
+    },
+    {
+      "method": "OneClassSVM",
+      "win_roc_auc": 0.8134255070150093,
+      "sess_roc_auc": 0.9089421745152355,
+      "sess_tpr_at_1pct_fpr": 0.44473684210526315,
+      "sess_fpr_at_1pct_budget": 0.02631578947368421,
+      "sess_fp_at_1pct_budget": 4,
+      "sess_tpr_at_5pct_fpr": 0.655921052631579,
+      "sess_fpr_at_5pct_budget": 0.05263157894736842,
+      "sess_f1_at_5pct_budget": 0.7897029702970297
+    },
+    {
+      "method": "Autoencoder_Deep",
+      "win_roc_auc": 0.8213517371571716,
+      "sess_roc_auc": 0.9300921918282549,
+      "sess_tpr_at_1pct_fpr": 0.4072368421052632,
+      "sess_fpr_at_1pct_budget": 0.039473684210526314,
+      "sess_fp_at_1pct_budget": 6,
+      "sess_tpr_at_5pct_fpr": 0.7197368421052631,
+      "sess_fpr_at_5pct_budget": 0.046052631578947366,
+      "sess_f1_at_5pct_budget": 0.8347958794353301
+    },
+    {
+      "method": "PM_Ensemble_Gauss_AE",
+      "win_roc_auc": 0.8375924558990054,
+      "sess_roc_auc": 0.9445766966759002,
+      "sess_tpr_at_1pct_fpr": 0.47960526315789476,
+      "sess_fpr_at_1pct_budget": 0.013157894736842105,
+      "sess_fp_at_1pct_budget": 2,
+      "sess_tpr_at_5pct_fpr": 0.75,
+      "sess_fpr_at_5pct_budget": 0.06578947368421052,
+      "sess_f1_at_5pct_budget": 0.8539325842696629
+    }
+  ],
+  "pm_per_cheat_zero_day": [
+    {
+      "cheat_family": "speedhack",
+      "severity": "blatant",
+      "sess_roc_auc": 0.9876644736842105,
+      "tpr_at_1pct_fpr": 0.7697368421052632,
+      "tpr_at_5pct_fpr": 0.9473684210526315
+    },
+    {
+      "cheat_family": "speedhack",
+      "severity": "stealth",
+      "sess_roc_auc": 0.8454596606648199,
+      "tpr_at_1pct_fpr": 0.1513157894736842,
+      "tpr_at_5pct_fpr": 0.3881578947368421
+    },
+    {
+      "cheat_family": "aimbot",
+      "severity": "blatant",
+      "sess_roc_auc": 0.9634262465373962,
+      "tpr_at_1pct_fpr": 0.625,
+      "tpr_at_5pct_fpr": 0.8355263157894737
+    },
+    {
+      "cheat_family": "aimbot",
+      "severity": "stealth",
+      "sess_roc_auc": 0.869935941828255,
+      "tpr_at_1pct_fpr": 0.23026315789473684,
+      "tpr_at_5pct_fpr": 0.4605263157894737
+    },
+    {
+      "cheat_family": "wallhack",
+      "severity": "blatant",
+      "sess_roc_auc": 0.983898891966759,
+      "tpr_at_1pct_fpr": 0.6578947368421053,
+      "tpr_at_5pct_fpr": 0.9473684210526315
+    },
+    {
+      "cheat_family": "wallhack",
+      "severity": "stealth",
+      "sess_roc_auc": 0.8897377077562327,
+      "tpr_at_1pct_fpr": 0.02631578947368421,
+      "tpr_at_5pct_fpr": 0.27631578947368424
+    },
+    {
+      "cheat_family": "resource_exploit",
+      "severity": "blatant",
+      "sess_roc_auc": 0.9935509002770083,
+      "tpr_at_1pct_fpr": 0.9210526315789473,
+      "tpr_at_5pct_fpr": 0.9868421052631579
+    },
+    {
+      "cheat_family": "resource_exploit",
+      "severity": "stealth",
+      "sess_roc_auc": 0.9299688365650969,
+      "tpr_at_1pct_fpr": 0.20394736842105263,
+      "tpr_at_5pct_fpr": 0.6513157894736842
+    },
+    {
+      "cheat_family": "macro_bot",
+      "severity": "blatant",
+      "sess_roc_auc": 0.9962777008310248,
+      "tpr_at_1pct_fpr": 0.9605263157894737,
+      "tpr_at_5pct_fpr": 0.9868421052631579
+    },
+    {
+      "cheat_family": "macro_bot",
+      "severity": "stealth",
+      "sess_roc_auc": 0.9858466066481995,
+      "tpr_at_1pct_fpr": 0.5855263157894737,
+      "tpr_at_5pct_fpr": 0.9868421052631579
+    }
+  ],
+  "individual_player_experiment": {
+    "player_guid": "caaba1385775",
+    "train_base_sessions": 17,
+    "val_base_sessions": 6,
+    "test_base_sessions": 6,
+    "individual_model_test": {
+      "accuracy": 0.9242424242424242,
+      "precision": 0.9508196721311475,
+      "recall_tpr": 0.9666666666666667,
+      "specificity_tnr": 0.5,
+      "fpr": 0.5,
+      "f1": 0.9586776859504132,
+      "mcc": 0.5070001778381038,
+      "roc_auc": 0.8319444444444444,
+      "pr_auc": 0.9774651208642942,
+      "tpr_at_fpr_1pct": 0.4,
+      "tpr_at_fpr_5pct": 0.4,
+      "tp": 58,
+      "fp": 3,
+      "tn": 3,
+      "fn": 2,
+      "threshold": 0.6084895397293786
+    },
+    "global_model_same_test": {
+      "accuracy": 0.8333333333333334,
+      "precision": 1.0,
+      "recall_tpr": 0.8166666666666667,
+      "specificity_tnr": 1.0,
+      "fpr": 0.0,
+      "f1": 0.8990825688073395,
+      "mcc": 0.5368754921931593,
+      "roc_auc": 0.9458333333333333,
+      "pr_auc": 0.9945405920170938,
+      "tpr_at_fpr_1pct": 0.8833333333333333,
+      "tpr_at_fpr_5pct": 0.8833333333333333,
+      "tp": 49,
+      "fp": 0,
+      "tn": 6,
+      "fn": 11,
+      "threshold": 0.7076541328127324
+    }
+  }
+}
